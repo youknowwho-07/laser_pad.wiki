@@ -1,4 +1,7 @@
 Welcome to the laser_pad wiki!
 
 - [ ] **Image Stream** - Get video stream from IP camera and get invividual frames to process
-* **Gray scale**
+- [ ] **Gray scale** - Convert frame to grayscale
+- [ ] **Threshold** - Calculate mean and standard deviation (for all frames or just for a few) and set threshold = mean + k*standarddeviation
+- [ ] **Black and White** - Convert grayscale to BnW with the threshold
+- [ ] **Add to Matrix** - Add the BnW image matrix to existing displayed matrix and send frame to display
